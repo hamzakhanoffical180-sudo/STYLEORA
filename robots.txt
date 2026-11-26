@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hamzakhanoffical180-sudo.github.io/STYLEORA/sitemap.xml
